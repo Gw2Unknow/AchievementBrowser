@@ -1,5 +1,407 @@
 [
   {
+    "version": 75,
+    "date": "2026-11-28",
+    "achievements": [
+      {
+        "ach_id": 1657,
+        "name": "Fire for Effect",
+        "markers": [
+          {
+            "op": "add",
+            "name": "Use Machine",
+            "map_id": 997,
+            "kind": "guide"
+          }
+        ]
+      },
+      {
+        "ach_id": 1660,
+        "name": "No Tricks",
+        "markers": [
+          {
+            "op": "add",
+            "name": "Kill mobs only with your Weapon. All Story Phase",
+            "map_id": 997,
+            "kind": "guide"
+          }
+        ]
+      },
+      {
+        "ach_id": 1661,
+        "name": "On Swift Wings",
+        "markers": [
+          {
+            "op": "add",
+            "name": "NPC 1",
+            "map_id": 994,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "NPC 2",
+            "map_id": 994,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "NPC 4",
+            "map_id": 994,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "NPC 5&6",
+            "map_id": 994,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "NPC 7",
+            "map_id": 994,
+            "kind": "guide"
+          },
+          {
+            "op": "edit",
+            "name": "TP here after you save Lindsay and kill Mobs.",
+            "map_id": 994,
+            "kind": "guide"
+          }
+        ]
+      },
+      {
+        "ach_id": 1662,
+        "name": "Mess with the Bull...",
+        "markers": [
+          {
+            "op": "add",
+            "name": "USE GOLEM AND DONT DIE TILL PHASE FINISH",
+            "map_id": 997,
+            "kind": "guide"
+          }
+        ]
+      },
+      {
+        "ach_id": 1665,
+        "name": "Timely Arrival",
+        "markers": [
+          {
+            "op": "add",
+            "name": "Tp here during\"Rescue and Escort the Seraph\"",
+            "map_id": 999,
+            "kind": "guide"
+          }
+        ]
+      },
+      {
+        "ach_id": 1671,
+        "name": "Nary a Pitfall",
+        "markers": [
+          {
+            "op": "add",
+            "name": "Put Scruffy in Follow Mode",
+            "map_id": 1000,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Tp here and use Generator",
+            "map_id": 1000,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Tp Here / Interact with Scruffy, Scan Detection",
+            "map_id": 1000,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Tp to Taimi",
+            "map_id": 1000,
+            "kind": "guide"
+          }
+        ]
+      },
+      {
+        "ach_id": 1672,
+        "name": "Leave No Survivors",
+        "markers": [
+          {
+            "op": "add",
+            "name": "3 Mobs",
+            "map_id": 1000,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "2 Mobs",
+            "map_id": 1000,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Take Sample here and kill 2 Ooze that Spawn",
+            "map_id": 1000,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "2 Mobs",
+            "map_id": 1000,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "3 Mobs",
+            "map_id": 1000,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "TP to VET. Burst to 50%",
+            "map_id": 1000,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Kill VET",
+            "map_id": 1000,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "2 Mobs",
+            "map_id": 1000,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Use Generator//see step in Description.",
+            "map_id": 1000,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "2 Mobs",
+            "map_id": 1000,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Mob",
+            "map_id": 1000,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Mob",
+            "map_id": 1000,
+            "kind": "guide"
+          },
+          {
+            "op": "edit",
+            "name": "TP here to spawn VET ASSASIN",
+            "map_id": 1000,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "3 Mobs",
+            "map_id": 1000,
+            "kind": "guide"
+          }
+        ]
+      },
+      {
+        "ach_id": 1673,
+        "name": "Crate Scrapper",
+        "markers": [
+          {
+            "op": "add",
+            "name": "Mob",
+            "map_id": 1000,
+            "kind": "guide"
+          }
+        ]
+      },
+      {
+        "ach_id": 1704,
+        "name": "Sneaky Sleuth",
+        "markers": [
+          {
+            "op": "add",
+            "name": "Nobleman//Number are options Choices in Convo",
+            "map_id": 1005,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Feathered Hat Nobleman",
+            "map_id": 1005,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Noblewoman",
+            "map_id": 1005,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Minister Arton",
+            "map_id": 1005,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Noble",
+            "map_id": 1005,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Servant",
+            "map_id": 1005,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Estelle",
+            "map_id": 1005,
+            "kind": "guide"
+          }
+        ]
+      },
+      {
+        "ach_id": 1787,
+        "name": "Not Under My Command",
+        "markers": [
+          {
+            "op": "edit",
+            "name": "TP here and Kill mobs fast",
+            "map_id": 1018,
+            "kind": "guide"
+          },
+          {
+            "op": "edit",
+            "name": "TP here and Kill mobs fast",
+            "map_id": 1018,
+            "kind": "guide"
+          }
+        ]
+      },
+      {
+        "ach_id": 1789,
+        "name": "Recon Demolitionist",
+        "markers": [
+          {
+            "op": "add",
+            "name": "1",
+            "map_id": 1018,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "2",
+            "map_id": 1018,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "3",
+            "map_id": 1018,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "4",
+            "map_id": 1018,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "5",
+            "map_id": 1018,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "6",
+            "map_id": 1018,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "7",
+            "map_id": 1018,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "8",
+            "map_id": 1018,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "9",
+            "map_id": 1018,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "10",
+            "map_id": 1018,
+            "kind": "guide"
+          }
+        ]
+      },
+      {
+        "ach_id": 1815,
+        "name": "Master of the Maze",
+        "markers": [
+          {
+            "op": "add",
+            "name": "Center",
+            "map_id": 1021,
+            "kind": "guide"
+          }
+        ]
+      },
+      {
+        "ach_id": 1818,
+        "name": "Connect the Dots",
+        "markers": [
+          {
+            "op": "add",
+            "name": "Rox",
+            "map_id": 1021,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Braham",
+            "map_id": 1021,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Marjory",
+            "map_id": 1021,
+            "kind": "guide"
+          },
+          {
+            "op": "add",
+            "name": "Kasmeer",
+            "map_id": 1021,
+            "kind": "guide"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "version": 74,
     "date": "2026-11-02",
     "achievements": [

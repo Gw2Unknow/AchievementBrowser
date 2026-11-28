@@ -8,6 +8,89 @@ Each release below lists the achievements and markers added/changed.
 
 <!-- releases below; newest first -->
 
+## v75 — 2026-11-28
+
+**53 marker(s) · 13 achievement(s)**
+
+### Fire for Effect (id 1657)
+- add · "Use Machine" · map 997 · guide
+
+### No Tricks (id 1660)
+- add · "Kill mobs only with your Weapon. All Story Phase" · map 997 · guide
+
+### On Swift Wings (id 1661)
+- add · "NPC 1" · map 994 · guide
+- add · "NPC 2" · map 994 · guide
+- add · "NPC 4" · map 994 · guide
+- add · "NPC 5&6" · map 994 · guide
+- add · "NPC 7" · map 994 · guide
+- edit · "TP here after you save Lindsay and kill Mobs." · map 994 · guide
+
+### Mess with the Bull... (id 1662)
+- add · "USE GOLEM AND DONT DIE TILL PHASE FINISH" · map 997 · guide
+
+### Timely Arrival (id 1665)
+- add · "Tp here during"Rescue and Escort the Seraph"" · map 999 · guide
+
+### Nary a Pitfall (id 1671)
+- add · "Put Scruffy in Follow Mode" · map 1000 · guide
+- add · "Tp here and use Generator" · map 1000 · guide
+- add · "Tp Here / Interact with Scruffy, Scan Detection" · map 1000 · guide
+- add · "Tp to Taimi" · map 1000 · guide
+
+### Leave No Survivors (id 1672)
+- add · "3 Mobs" · map 1000 · guide
+- add · "2 Mobs" · map 1000 · guide
+- add · "Take Sample here and kill 2 Ooze that Spawn" · map 1000 · guide
+- add · "2 Mobs" · map 1000 · guide
+- add · "3 Mobs" · map 1000 · guide
+- add · "TP to VET. Burst to 50%" · map 1000 · guide
+- add · "Kill VET" · map 1000 · guide
+- add · "2 Mobs" · map 1000 · guide
+- add · "Use Generator//see step in Description." · map 1000 · guide
+- add · "2 Mobs" · map 1000 · guide
+- add · "Mob" · map 1000 · guide
+- add · "Mob" · map 1000 · guide
+- edit · "TP here to spawn VET ASSASIN" · map 1000 · guide
+- add · "3 Mobs" · map 1000 · guide
+
+### Crate Scrapper (id 1673)
+- add · "Mob" · map 1000 · guide
+
+### Sneaky Sleuth (id 1704)
+- add · "Nobleman//Number are options Choices in Convo" · map 1005 · guide
+- add · "Feathered Hat Nobleman" · map 1005 · guide
+- add · "Noblewoman" · map 1005 · guide
+- add · "Minister Arton" · map 1005 · guide
+- add · "Noble" · map 1005 · guide
+- add · "Servant" · map 1005 · guide
+- add · "Estelle" · map 1005 · guide
+
+### Not Under My Command (id 1787)
+- edit · "TP here and Kill mobs fast" · map 1018 · guide
+- edit · "TP here and Kill mobs fast" · map 1018 · guide
+
+### Recon Demolitionist (id 1789)
+- add · "1" · map 1018 · guide
+- add · "2" · map 1018 · guide
+- add · "3" · map 1018 · guide
+- add · "4" · map 1018 · guide
+- add · "5" · map 1018 · guide
+- add · "6" · map 1018 · guide
+- add · "7" · map 1018 · guide
+- add · "8" · map 1018 · guide
+- add · "9" · map 1018 · guide
+- add · "10" · map 1018 · guide
+
+### Master of the Maze (id 1815)
+- add · "Center" · map 1021 · guide
+
+### Connect the Dots (id 1818)
+- add · "Rox" · map 1021 · guide
+- add · "Braham" · map 1021 · guide
+- add · "Marjory" · map 1021 · guide
+- add · "Kasmeer" · map 1021 · guide
+
 ## v74 — 2026-11-02
 
 **17 marker(s) · 8 achievement(s)**
