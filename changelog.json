@@ -1,5 +1,23 @@
 [
   {
+    "version": 77,
+    "date": "2026-12-08",
+    "achievements": [
+      {
+        "ach_id": 8873,
+        "name": "Grotto Aficionado",
+        "markers": [
+          {
+            "op": "edit",
+            "name": "Monument Grotto",
+            "map_id": 1595,
+            "kind": "bit 3"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "version": 76,
     "date": "2026-12-08",
     "achievements": [
