@@ -8,6 +8,13 @@ Each release below lists the achievements and markers added/changed.
 
 <!-- releases below; newest first -->
 
+## v78 — 2026-12-08
+
+**1 marker(s) · 1 achievement(s)**
+
+### Grotto Aficionado (id 8873)
+- edit · "Monument Grotto" · map 1595 · bit 3
+
 ## v77 — 2026-12-08
 
 **1 marker(s) · 1 achievement(s)**
