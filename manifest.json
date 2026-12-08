@@ -1,404 +1,140 @@
 {
-  "version": 75,
-  "published_at": "2026-11-28T11:19:05Z",
+  "version": 76,
+  "published_at": "2026-12-08T23:12:20Z",
   "min_plugin_version": "0.1.0",
-  "sha256": "2789665dac34531918cebd737bf64f369661567ac24f7b1804b0e9c8fb803efd",
-  "size": 282283,
+  "sha256": "bbba6f9cd1b2bddffa670e59166eaff437ad1a1be9a803e5375fc359f43a30e8",
+  "size": 283833,
   "url": "https://raw.githubusercontent.com/Gw2Unknow/AchievementBrowser/main/AB_Community.taco",
   "changes": [
     {
-      "ach_id": 1657,
-      "name": "Fire for Effect",
+      "ach_id": 9180,
+      "name": "Helping Hylek: Kill Krait",
       "markers": [
         {
           "op": "add",
-          "name": "Use Machine",
-          "map_id": 997,
-          "kind": "guide"
+          "name": "Helping Hylek: Kill Krait",
+          "map_id": 29,
+          "kind": "objective"
         }
       ]
     },
     {
-      "ach_id": 1660,
-      "name": "No Tricks",
+      "ach_id": 9183,
+      "name": "Radiance of the Sun God",
       "markers": [
         {
           "op": "add",
-          "name": "Kill mobs only with your Weapon. All Story Phase",
-          "map_id": 997,
-          "kind": "guide"
-        }
-      ]
-    },
-    {
-      "ach_id": 1661,
-      "name": "On Swift Wings",
-      "markers": [
-        {
-          "op": "add",
-          "name": "NPC 1",
-          "map_id": 994,
-          "kind": "guide"
+          "name": "Radiance of the Sun God bit 4",
+          "map_id": 73,
+          "kind": "bit 3"
         },
         {
           "op": "add",
-          "name": "NPC 2",
-          "map_id": 994,
-          "kind": "guide"
+          "name": "Radiance of the Sun God bit 5",
+          "map_id": 73,
+          "kind": "bit 4"
         },
         {
           "op": "add",
-          "name": "NPC 4",
-          "map_id": 994,
-          "kind": "guide"
+          "name": "Radiance of the Sun God bit 6",
+          "map_id": 73,
+          "kind": "bit 5"
         },
         {
           "op": "add",
-          "name": "NPC 5&6",
-          "map_id": 994,
-          "kind": "guide"
+          "name": "Radiance of the Sun God bit 7",
+          "map_id": 73,
+          "kind": "bit 6"
         },
         {
           "op": "add",
-          "name": "NPC 7",
-          "map_id": 994,
-          "kind": "guide"
-        },
-        {
-          "op": "edit",
-          "name": "TP here after you save Lindsay and kill Mobs.",
-          "map_id": 994,
-          "kind": "guide"
-        }
-      ]
-    },
-    {
-      "ach_id": 1662,
-      "name": "Mess with the Bull...",
-      "markers": [
-        {
-          "op": "add",
-          "name": "USE GOLEM AND DONT DIE TILL PHASE FINISH",
-          "map_id": 997,
-          "kind": "guide"
-        }
-      ]
-    },
-    {
-      "ach_id": 1665,
-      "name": "Timely Arrival",
-      "markers": [
-        {
-          "op": "add",
-          "name": "Tp here during\"Rescue and Escort the Seraph\"",
-          "map_id": 999,
-          "kind": "guide"
-        }
-      ]
-    },
-    {
-      "ach_id": 1671,
-      "name": "Nary a Pitfall",
-      "markers": [
-        {
-          "op": "add",
-          "name": "Put Scruffy in Follow Mode",
-          "map_id": 1000,
-          "kind": "guide"
+          "name": "Radiance of the Sun God bit 8",
+          "map_id": 73,
+          "kind": "bit 7"
         },
         {
           "op": "add",
-          "name": "Tp here and use Generator",
-          "map_id": 1000,
-          "kind": "guide"
+          "name": "Radiance of the Sun God bit 9",
+          "map_id": 23,
+          "kind": "bit 8"
         },
         {
           "op": "add",
-          "name": "Tp Here / Interact with Scruffy, Scan Detection",
-          "map_id": 1000,
-          "kind": "guide"
+          "name": "Radiance of the Sun God bit 10",
+          "map_id": 35,
+          "kind": "bit 9"
         },
         {
           "op": "add",
-          "name": "Tp to Taimi",
-          "map_id": 1000,
-          "kind": "guide"
-        }
-      ]
-    },
-    {
-      "ach_id": 1672,
-      "name": "Leave No Survivors",
-      "markers": [
-        {
-          "op": "add",
-          "name": "3 Mobs",
-          "map_id": 1000,
-          "kind": "guide"
+          "name": "Radiance of the Sun God bit 11",
+          "map_id": 23,
+          "kind": "bit 10"
         },
         {
           "op": "add",
-          "name": "2 Mobs",
-          "map_id": 1000,
-          "kind": "guide"
+          "name": "Radiance of the Sun God bit 12",
+          "map_id": 29,
+          "kind": "bit 11"
         },
         {
           "op": "add",
-          "name": "Take Sample here and kill 2 Ooze that Spawn",
-          "map_id": 1000,
-          "kind": "guide"
+          "name": "Radiance of the Sun God bit 14",
+          "map_id": 39,
+          "kind": "bit 13"
         },
         {
           "op": "add",
-          "name": "2 Mobs",
-          "map_id": 1000,
-          "kind": "guide"
+          "name": "#1 Radiance of the Sun God bit 15",
+          "map_id": 39,
+          "kind": "bit 14"
         },
         {
           "op": "add",
-          "name": "3 Mobs",
-          "map_id": 1000,
-          "kind": "guide"
+          "name": "#2 Radiance of the Sun God bit 15",
+          "map_id": 39,
+          "kind": "bit 14"
         },
         {
           "op": "add",
-          "name": "TP to VET. Burst to 50%",
-          "map_id": 1000,
-          "kind": "guide"
+          "name": "#3 Radiance of the Sun God bit 15",
+          "map_id": 39,
+          "kind": "bit 14"
         },
         {
           "op": "add",
-          "name": "Kill VET",
-          "map_id": 1000,
-          "kind": "guide"
+          "name": "#4 Radiance of the Sun God bit 15",
+          "map_id": 39,
+          "kind": "bit 14"
         },
         {
           "op": "add",
-          "name": "2 Mobs",
-          "map_id": 1000,
-          "kind": "guide"
+          "name": "#5 Radiance of the Sun God bit 15",
+          "map_id": 39,
+          "kind": "bit 14"
         },
         {
           "op": "add",
-          "name": "Use Generator//see step in Description.",
-          "map_id": 1000,
-          "kind": "guide"
+          "name": "#6 Radiance of the Sun God bit 15",
+          "map_id": 39,
+          "kind": "bit 14"
         },
         {
           "op": "add",
-          "name": "2 Mobs",
-          "map_id": 1000,
-          "kind": "guide"
+          "name": "Radiance of the Sun God bit 16",
+          "map_id": 39,
+          "kind": "bit 15"
         },
         {
           "op": "add",
-          "name": "Mob",
-          "map_id": 1000,
-          "kind": "guide"
+          "name": "Radiance of the Sun God bit 19",
+          "map_id": 53,
+          "kind": "bit 18"
         },
         {
           "op": "add",
-          "name": "Mob",
-          "map_id": 1000,
-          "kind": "guide"
-        },
-        {
-          "op": "edit",
-          "name": "TP here to spawn VET ASSASIN",
-          "map_id": 1000,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "3 Mobs",
-          "map_id": 1000,
-          "kind": "guide"
-        }
-      ]
-    },
-    {
-      "ach_id": 1673,
-      "name": "Crate Scrapper",
-      "markers": [
-        {
-          "op": "add",
-          "name": "Mob",
-          "map_id": 1000,
-          "kind": "guide"
-        }
-      ]
-    },
-    {
-      "ach_id": 1704,
-      "name": "Sneaky Sleuth",
-      "markers": [
-        {
-          "op": "add",
-          "name": "Nobleman//Number are options Choices in Convo",
-          "map_id": 1005,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "Feathered Hat Nobleman",
-          "map_id": 1005,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "Noblewoman",
-          "map_id": 1005,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "Minister Arton",
-          "map_id": 1005,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "Noble",
-          "map_id": 1005,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "Servant",
-          "map_id": 1005,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "Estelle",
-          "map_id": 1005,
-          "kind": "guide"
-        }
-      ]
-    },
-    {
-      "ach_id": 1787,
-      "name": "Not Under My Command",
-      "markers": [
-        {
-          "op": "edit",
-          "name": "TP here and Kill mobs fast",
-          "map_id": 1018,
-          "kind": "guide"
-        },
-        {
-          "op": "edit",
-          "name": "TP here and Kill mobs fast",
-          "map_id": 1018,
-          "kind": "guide"
-        }
-      ]
-    },
-    {
-      "ach_id": 1789,
-      "name": "Recon Demolitionist",
-      "markers": [
-        {
-          "op": "add",
-          "name": "1",
-          "map_id": 1018,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "2",
-          "map_id": 1018,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "3",
-          "map_id": 1018,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "4",
-          "map_id": 1018,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "5",
-          "map_id": 1018,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "6",
-          "map_id": 1018,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "7",
-          "map_id": 1018,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "8",
-          "map_id": 1018,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "9",
-          "map_id": 1018,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "10",
-          "map_id": 1018,
-          "kind": "guide"
-        }
-      ]
-    },
-    {
-      "ach_id": 1815,
-      "name": "Master of the Maze",
-      "markers": [
-        {
-          "op": "add",
-          "name": "Center",
-          "map_id": 1021,
-          "kind": "guide"
-        }
-      ]
-    },
-    {
-      "ach_id": 1818,
-      "name": "Connect the Dots",
-      "markers": [
-        {
-          "op": "add",
-          "name": "Rox",
-          "map_id": 1021,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "Braham",
-          "map_id": 1021,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "Marjory",
-          "map_id": 1021,
-          "kind": "guide"
-        },
-        {
-          "op": "add",
-          "name": "Kasmeer",
-          "map_id": 1021,
-          "kind": "guide"
+          "name": "Radiance of the Sun God bit 2",
+          "map_id": 53,
+          "kind": "bit 1"
         }
       ]
     }

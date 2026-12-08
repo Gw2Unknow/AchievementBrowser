@@ -1,5 +1,143 @@
 [
   {
+    "version": 76,
+    "date": "2026-12-08",
+    "achievements": [
+      {
+        "ach_id": 9180,
+        "name": "Helping Hylek: Kill Krait",
+        "markers": [
+          {
+            "op": "add",
+            "name": "Helping Hylek: Kill Krait",
+            "map_id": 29,
+            "kind": "objective"
+          }
+        ]
+      },
+      {
+        "ach_id": 9183,
+        "name": "Radiance of the Sun God",
+        "markers": [
+          {
+            "op": "add",
+            "name": "Radiance of the Sun God bit 4",
+            "map_id": 73,
+            "kind": "bit 3"
+          },
+          {
+            "op": "add",
+            "name": "Radiance of the Sun God bit 5",
+            "map_id": 73,
+            "kind": "bit 4"
+          },
+          {
+            "op": "add",
+            "name": "Radiance of the Sun God bit 6",
+            "map_id": 73,
+            "kind": "bit 5"
+          },
+          {
+            "op": "add",
+            "name": "Radiance of the Sun God bit 7",
+            "map_id": 73,
+            "kind": "bit 6"
+          },
+          {
+            "op": "add",
+            "name": "Radiance of the Sun God bit 8",
+            "map_id": 73,
+            "kind": "bit 7"
+          },
+          {
+            "op": "add",
+            "name": "Radiance of the Sun God bit 9",
+            "map_id": 23,
+            "kind": "bit 8"
+          },
+          {
+            "op": "add",
+            "name": "Radiance of the Sun God bit 10",
+            "map_id": 35,
+            "kind": "bit 9"
+          },
+          {
+            "op": "add",
+            "name": "Radiance of the Sun God bit 11",
+            "map_id": 23,
+            "kind": "bit 10"
+          },
+          {
+            "op": "add",
+            "name": "Radiance of the Sun God bit 12",
+            "map_id": 29,
+            "kind": "bit 11"
+          },
+          {
+            "op": "add",
+            "name": "Radiance of the Sun God bit 14",
+            "map_id": 39,
+            "kind": "bit 13"
+          },
+          {
+            "op": "add",
+            "name": "#1 Radiance of the Sun God bit 15",
+            "map_id": 39,
+            "kind": "bit 14"
+          },
+          {
+            "op": "add",
+            "name": "#2 Radiance of the Sun God bit 15",
+            "map_id": 39,
+            "kind": "bit 14"
+          },
+          {
+            "op": "add",
+            "name": "#3 Radiance of the Sun God bit 15",
+            "map_id": 39,
+            "kind": "bit 14"
+          },
+          {
+            "op": "add",
+            "name": "#4 Radiance of the Sun God bit 15",
+            "map_id": 39,
+            "kind": "bit 14"
+          },
+          {
+            "op": "add",
+            "name": "#5 Radiance of the Sun God bit 15",
+            "map_id": 39,
+            "kind": "bit 14"
+          },
+          {
+            "op": "add",
+            "name": "#6 Radiance of the Sun God bit 15",
+            "map_id": 39,
+            "kind": "bit 14"
+          },
+          {
+            "op": "add",
+            "name": "Radiance of the Sun God bit 16",
+            "map_id": 39,
+            "kind": "bit 15"
+          },
+          {
+            "op": "add",
+            "name": "Radiance of the Sun God bit 19",
+            "map_id": 53,
+            "kind": "bit 18"
+          },
+          {
+            "op": "add",
+            "name": "Radiance of the Sun God bit 2",
+            "map_id": 53,
+            "kind": "bit 1"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "version": 75,
     "date": "2026-11-28",
     "achievements": [

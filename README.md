@@ -8,6 +8,34 @@ Each release below lists the achievements and markers added/changed.
 
 <!-- releases below; newest first -->
 
+## v76 — 2026-12-08
+
+**20 marker(s) · 2 achievement(s)**
+
+### Helping Hylek: Kill Krait (id 9180)
+- add · "Helping Hylek: Kill Krait" · map 29 · objective
+
+### Radiance of the Sun God (id 9183)
+- add · "Radiance of the Sun God bit 4" · map 73 · bit 3
+- add · "Radiance of the Sun God bit 5" · map 73 · bit 4
+- add · "Radiance of the Sun God bit 6" · map 73 · bit 5
+- add · "Radiance of the Sun God bit 7" · map 73 · bit 6
+- add · "Radiance of the Sun God bit 8" · map 73 · bit 7
+- add · "Radiance of the Sun God bit 9" · map 23 · bit 8
+- add · "Radiance of the Sun God bit 10" · map 35 · bit 9
+- add · "Radiance of the Sun God bit 11" · map 23 · bit 10
+- add · "Radiance of the Sun God bit 12" · map 29 · bit 11
+- add · "Radiance of the Sun God bit 14" · map 39 · bit 13
+- add · "#1 Radiance of the Sun God bit 15" · map 39 · bit 14
+- add · "#2 Radiance of the Sun God bit 15" · map 39 · bit 14
+- add · "#3 Radiance of the Sun God bit 15" · map 39 · bit 14
+- add · "#4 Radiance of the Sun God bit 15" · map 39 · bit 14
+- add · "#5 Radiance of the Sun God bit 15" · map 39 · bit 14
+- add · "#6 Radiance of the Sun God bit 15" · map 39 · bit 14
+- add · "Radiance of the Sun God bit 16" · map 39 · bit 15
+- add · "Radiance of the Sun God bit 19" · map 53 · bit 18
+- add · "Radiance of the Sun God bit 2" · map 53 · bit 1
+
 ## v75 — 2026-11-28
 
 **53 marker(s) · 13 achievement(s)**
